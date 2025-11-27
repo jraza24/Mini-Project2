@@ -1,0 +1,120 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+}
+
+/* Top control bar with grouped inputs */
+#top-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #e5e5e5;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Controls are stacked vertically */
+.control-group {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+}
+
+.control-group label {
+    font-weight: bold;
+    margin-bottom: 0.2rem;
+}
+
+/* Inputs and selects share a consistent style */
+#searchInput,
+#sortSelect,
+#filterSelect,
+#fileInput {
+    padding: 0.4rem;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background: white;
+}
+
+/* Two-column layout: course list + details panel */
+main {
+    display: flex;
+    height: calc(100vh - 80px);
+}
+
+/* Scrollable list of courses */
+#course-list {
+    flex: 2;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+/* Message shown before loading data or when empty */
+.placeholder {
+    color: #777;
+    font-size: 1rem;
+}
+
+/* Course cards shown in the list */
+.course-card {
+    background: white;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.course-card:hover {
+    background: #f0f0f0;
+}
+
+/* Title and metadata inside a card */
+.course-title {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.course-meta {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 0.3rem;
+}
+
+/* Details panel shown on the right */
+#course-details {
+    flex: 1;
+    background: #ffffff;
+    border-left: 1px solid #ccc;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+#course-details.hidden {
+    display: none;
+}
+
+/* Close button inside details panel */
+#closeDetails {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+}
+
+/* Error notification box */
+#errorBox {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #ffdddd;
+    border: 1px solid #cc0000;
+    padding: 1rem;
+    border-radius: 5px;
+    color: #900;
+    max-width: 300px;
+}
+
+#errorBox.hidden {
+    display: none;
+}

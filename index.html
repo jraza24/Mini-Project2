@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Course Explorer</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Top controls for loading, searching, sorting, and filtering -->
+    <header id="top-bar">
+
+        <div class="control-group">
+            <label for="fileInput">Load Courses JSON:</label>
+            <input type="file" id="fileInput" accept=".json">
+        </div>
+
+        <div class="control-group">
+            <input type="text" id="searchInput" placeholder="Search courses...">
+        </div>
+
+        <div class="control-group">
+            <label for="sortSelect">Sort By:</label>
+            <select id="sortSelect">
+                <option value="title">Title (A–Z)</option>
+                <option value="category">Category</option>
+                <option value="posted">Posted Date</option>
+            </select>
+        </div>
+
+        <div class="control-group">
+            <label for="filterSelect">Filter Category:</label>
+            <select id="filterSelect">
+                <option value="all">All</option>
+            </select>
+        </div>
+
+    </header>
+
+    <!-- Main content area: course list and details panel -->
+    <main>
+        <section id="course-list">
+            <p class="placeholder">No courses loaded yet.</p>
+        </section>
+
+        <!-- Details panel is shown only when a course is clicked -->
+        <aside id="course-details" class="hidden">
+            <button id="closeDetails">Close</button>
+            <h2>Course Details</h2>
+            <div id="detailsContainer"></div>
+        </aside>
+    </main>
+
+    <!-- Error box for messages displayed by JavaScript -->
+    <div id="errorBox" class="hidden"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
